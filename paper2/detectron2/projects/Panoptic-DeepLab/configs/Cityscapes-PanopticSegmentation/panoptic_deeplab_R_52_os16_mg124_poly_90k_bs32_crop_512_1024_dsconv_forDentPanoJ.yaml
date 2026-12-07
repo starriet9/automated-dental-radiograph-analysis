@@ -1,0 +1,9 @@
+# Added by Jun-Young Cha (2021) for panoptic segmentation of dental panoramic radiographs.
+# Based on Detectron2 (https://github.com/facebookresearch/detectron2) at commit c152862a; Apache License 2.0.
+_BASE_: panoptic_deeplab_R_52_os16_mg124_poly_90k_bs32_crop_512_1024_dsconv.yaml
+DATASETS:
+  TRAIN: ("panopticSeg_dentPanoJ_train",)
+  TEST: ("panopticSeg_dentPanoJ_val",)
+MODEL:
+  SEM_SEG_HEAD:
+    NUM_CLASSES: 8

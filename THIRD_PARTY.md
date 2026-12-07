@@ -1,0 +1,15 @@
+# Third-party code
+
+This repository contains modified copies of files from the open-source projects below. Those files remain under their original licenses, and each file I changed starts with a notice saying so. The license texts are in `LICENSES/`.
+
+| Project | License | Where it appears here |
+|---|---|---|
+| [Detectron2](https://github.com/facebookresearch/detectron2) (Facebook AI Research) | Apache-2.0 (`LICENSES/Apache-2.0.txt`) | `paper2/detectron2/`: 12 files modified or added, based on commit `c152862` (list in `paper2/detectron2/MODIFIED_FILES.md`). `paper1/src/Det2mypkg_evalJ/Det2mymod_evalJ.py`: two methods adapted from `detectron2/evaluation/coco_evaluation.py` (v0.1.3). `paper1/src/Det2_myPkgJ/Det2_myModule1J.py`: parts adapted from `detectron2/utils/visualizer.py`, `detectron2/modeling/roi_heads/keypoint_head.py` and `detectron2/data/datasets/builtin_meta.py` (v0.1.3). `paper1/notebooks/PA_kp_paper.ipynb`: started from the Detectron2 Colab tutorial; its dataset-registration, keypoint-head, trainer, dataset-mapper, visualizer and inference cells adapt code from `detectron2/data/datasets/builtin_meta.py`, `detectron2/modeling/roi_heads/keypoint_head.py`, `detectron2/engine/defaults.py`, `detectron2/data/dataset_mapper.py`, `detectron2/data/detection_utils.py`, `detectron2/utils/visualizer.py`, `detectron2/evaluation/evaluator.py` and `detectron2/checkpoint/detection_checkpoint.py` (v0.1.3). |
+| [coco-analyze](https://github.com/matteorr/coco-analyze) (Ronchi and Perona) | MIT (`LICENSES/coco-analyze-MIT.txt`) | `paper1/coco-analyze/`: modified files based on commit `d412f7c` (list in `paper1/coco-analyze/MODIFIED_FILES.md`). `paper1/notebooks/PA_kp_paper.ipynb`: the precision–recall plotting cell subclasses `COCOanalyze` and adapts two of its methods. `paper1/src/Det2_OKSclassJ.py`: `compute_OKS_j` follows `compute_kpts_oks` in `analysisAPI/utilities.py`. |
+| [pycocotools](https://github.com/cocodataset/cocoapi) (Dollár and Lin), as shipped inside coco-analyze | Simplified BSD (`LICENSES/pycocotools-BSD-2-Clause.txt`) | `paper1/coco-analyze/pycocotools/coco.py` and `cocoeval.py` (modified), `maskApi.c` and `maskApi.h` (unchanged copies). |
+| [panopticapi](https://github.com/cocodataset/panopticapi) (Kirillov) | BSD 2-Clause (`LICENSES/panopticapi-BSD-2-Clause.txt`) | `paper2/panopticapi/panopticapi/evaluation.py`, based on commit `118ffab`. |
+| [PyTorch tutorials](https://github.com/pytorch/tutorials) | BSD 3-Clause (`LICENSES/pytorch-tutorials-BSD-3-Clause.txt`) | `paper1/notebooks/PA_kp_paper_uplowClassifier.ipynb`: the training loop and the prediction-display function are adapted from the transfer-learning tutorial. |
+
+My changes to [cityscapesScripts](https://github.com/mcordts/cityscapesScripts) are not copied into this repository. That project is distributed under the Cityscapes license terms, so the changes are kept as a fork of the original repository, which retains its `license.txt`: [`starriet9/cityscapesScripts`](https://github.com/starriet9/cityscapesScripts).
+
+Everything else in this repository is my own work and is under the MIT license (`LICENSE`).
